@@ -1,4 +1,4 @@
-FROM alpine:3.15.5
+FROM alpine:3.25.1
 
 ARG VCS_REF
 
